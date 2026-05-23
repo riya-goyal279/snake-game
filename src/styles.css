@@ -1,0 +1,38 @@
+.App {
+  font-family: sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+.container {
+  text-align: center;
+}
+
+.grid {
+  border: 1px solid black;
+  max-width: fit-content;
+  margin: auto;
+}
+
+.row {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.cell {
+  width: 20px;
+  height: 20px;
+}
+
+.cell.active {
+  background-color: green;
+}
+
+.food {
+  background-color: orangered;
+  border-radius: 50%;
+  border: 2px solid white;
+}
